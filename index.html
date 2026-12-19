@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>山海经 · SHANHAI JING — 物竞天择，适者生存</title>
+<meta name="title-zh" content="山海经 · SHANHAI JING — 物竞天择，适者生存">
+<meta name="title-en" content="SHANHAI JING — Natural selection, survival of the fittest">
+<meta name="description" content="山海经：取材《山海经》神话的原创国风进化生存游戏。十名英雄同岛混战，每级随机化形，大灾变后最后存活者胜。单个 HTML 文件，浏览器即开即玩，电脑与手机皆可。">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:title" content="山海经 · SHANHAI JING">
+<meta property="og:description" content="原创国风进化生存游戏 · 十人同岛 · 每级随机化形 · 大灾变后最后存活者胜">
+<meta property="og:type" content="website">
+<!--M:head-->
+<link rel="icon" href="assets/cg/favicon.ico" sizes="any">
+<link rel="icon" href="assets/cg/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="assets/cg/apple-touch-icon.png">
+<meta property="og:image" content="https://lixuan27.github.io/ShanhaiJing/assets/cg/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lixuan27.github.io/ShanhaiJing/assets/cg/og.jpg">
+<!--/M:head-->
+<link rel="icon" href="assets/site/seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site/site.css">
+</head>
+<body>
+<!-- 顶栏 -->
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/site/seal.svg" alt=""><span><span class="z">山海经</span><span class="e">Shanhai Jing</span></span><small class="z">SHANHAI JING</small></a>
+  <nav class="links">
+    <a href="#loop"><span class="z">玩法</span><span class="e">Loop</span></a>
+    <a href="#rules"><span class="z">规则</span><span class="e">Rules</span></a>
+    <a href="#controls"><span class="z">操作</span><span class="e">Controls</span></a>
+    <a href="#habs"><span class="z">类别</span><span class="e">Classes</span></a>
+    <a href="#dex"><span class="z">图鉴</span><span class="e">Bestiary</span></a>
+    <a href="#mech"><span class="z">机制</span><span class="e">Skills</span></a>
+    <a href="#shots"><span class="z">动图</span><span class="e">Clips</span></a>
+    <a href="#world"><span class="z">山海</span><span class="e">World</span></a>
+    <a href="#cata"><span class="z">大灾变</span><span class="e">Cataclysm</span></a>
+    <a href="#cg">CG</a>
+    <a href="#play"><span class="z">下载</span><span class="e">Download</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="语言 / Language"><button data-l="zh" aria-pressed="true">中</button><button data-l="en" aria-pressed="false">EN</button></div>
+  <button class="burger" aria-label="菜单 / Menu">☰</button>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+<!--M:hero-->
+<div class="kv"><picture><source media="(min-width:1300px),(min-width:700px) and (min-resolution:1.5dppx)" srcset="assets/cg/poster_main.jpg"><img src="assets/cg/poster_main_1280.webp" width="2560" height="1440" alt="山海经 · 物竞天择，适者生存" fetchpriority="high" decoding="async"></picture></div>
+<!--/M:hero-->
+  <div class="in">
+    <div class="tt">
+    <h1><img src="assets/site/title_zh.png" width="1060" height="380" alt="山海经"></h1>
+    <span class="tt-en">SHANHAI JING</span>
+    <div class="motto"><img class="z" src="assets/site/motto_zh.png" width="1180" height="170" alt="物竞天择，适者生存"><div class="e en-m">Natural selection, survival of the fittest</div></div>
+    </div>
+    <p class="lead"><span class="z">从一只萤火幼虫开始，在神话海岛上猎杀、化形、争霸，直到天地失序。</span><span class="e">Begin as a glowing grub. Hunt, transform and rise on an island of myth — until heaven and earth fall into chaos.</span></p>
+    <div class="cta">
+      <a class="btn pri" href="ShanhaiGenesis.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span class="z">在线试玩（电脑）</span><span class="e">Play on PC</span></a>
+      <a class="btn" href="ShanhaiJing_Mobile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M18 12h.01"/></svg><span class="z">手机试玩</span><span class="e">Play on Mobile</span></a>
+      <a class="btn ghost" href="#play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m-5-5l5 5 5-5M4 20h16"/></svg><span class="z">下载</span><span class="e">Download</span></a>
+    </div>
+    <div class="stats">
+      <div><b>10</b><span class="z">名英雄同岛</span><span class="e">heroes, one island</span></div>
+      <div><b>82</b><span class="z">种可化形态</span><span class="e">forms to become</span></div>
+      <div><b>4</b><span class="z">大类别</span><span class="e">classes</span></div>
+      <div><b>15</b><span class="z">级 · 每级一化</span><span class="e">levels, new form each</span></div>
+      <div><b>53</b><span class="z">件装备</span><span class="e">items</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">▼</div>
+</section>
+
+<!-- 一句话介绍 -->
+<section class="intro">
+  <div class="wrap rv">
+    <p class="big z">《山海经》里的异兽、神祇与精怪化生于一座海岛。<b>十名英雄</b>同时登岛，从幼虫起步，<b>每升一级都随机化为全新的物种</b>；当足够多的英雄踏入终极形态，<b>大灾变</b>降临，众生狂暴、死亡即淘汰，<b>最后存活者胜</b>。</p>
+    <p class="big e">The beasts, gods and spirits of the <i>Classic of Mountains and Seas</i> come to life on one island. <b>Ten heroes</b> land at once, start as hatchlings, and <b>turn into a brand-new species at every level</b>. When enough of them reach their ultimate form, the <b>Cataclysm</b> falls: everything turns berserk, death is final, and the <b>last one standing wins</b>.</p>
+    <div class="pills">
+      <span class="z">单个 HTML 文件 · 零依赖</span><span class="e">One HTML file · zero dependencies</span>
+      <span class="z">WebGL2 实时 3D</span><span class="e">Real-time WebGL2 3D</span>
+      <span class="z">电脑版 + 手游版</span><span class="e">PC + mobile builds</span>
+      <span class="z">中文 / English</span><span class="e">Chinese / English</span>
+      <span class="z">可离线运行</span><span class="e">Runs offline</span>
+      <span class="z">原创作品</span><span class="e">Original work</span>
+    </div>
+  </div>
+</section>
+
+<!-- CG -->
+<section class="cg" id="cg">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">序</div><div><span class="sub">Prologue · CG</span><h2><span class="z">序章 · 山海化生</span><span class="e">Prologue: Where Myth Takes Flesh</span></h2><p><span class="z">一段原创 CG 动画，交代这座岛的来历。</span><span class="e">An original animated short telling how the island came to be.</span></p></div></div>
+    <div class="rv">
+<!--M:cg-->
+<div class="player" data-fallback="assets/cg/shanhai_cg.webp" data-alt="山海经 · CG 动画"><video preload="none" playsinline poster="assets/site/cg_cover.jpg"><source src="assets/cg/shanhai_cg.webm" type="video/webm"></video><button class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z"/></svg></button></div>
+<!--/M:cg-->
+    </div>
+    <div class="cap">
+<!--M:cgcap-->
+<span><span class="z">约 23 秒的过场 CG：从山海全景推进，奇幻诸族亮相、终极形态释放超大招、大灾变降临，最后定格在金色标题「山海经」。</span><span class="e">A 23-second cinematic: from a sweeping view of the isles to the fantastic kin, an ultimate-form super move and the Cataclysm, ending on the golden title.</span></span><span><span class="z">约 23 秒 · 点击播放（有声）</span><span class="e">About 23 s · click to play (with sound)</span></span>
+<!--/M:cgcap-->
+    </div>
+  </div>
+</section>
+
+<!-- 核心玩法 -->
+<section class="alt" id="loop">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">壹</div><div><span class="sub">Core Loop</span><h2><span class="z">核心玩法</span><span class="e">How a Match Flows</span></h2><p><span class="z">一局约 13–17 分钟，四步走完。</span><span class="e">About 13–17 minutes a match, in four beats.</span></p></div></div>
+    <div class="card loop rv">
+      <div class="st" style="--c:#9fe6a0"><div class="ic"><svg viewBox="0 0 48 48"><path d="M24 42V20"/><path d="M24 26c-8 0-12-6-12-12 8 0 12 5 12 12z"/><path d="M24 22c0-8 5-13 13-13 0 8-5 13-13 13z"/></svg></div><h3><span class="z">成长</span><span class="e">Grow</span></h3><p><span class="z">打野、占瞭望台、买装备。成长期英雄之间无法互伤。</span><span class="e">Hunt, hold watchtowers, buy gear. Heroes cannot hurt each other yet.</span></p></div>
+      <div class="st" style="--c:#c8a0ff"><div class="ic"><svg viewBox="0 0 48 48"><path d="M10 30a14 14 0 0 1 24-14"/><path d="M38 18a14 14 0 0 1-24 14"/><path d="M34 8v8h-8M14 40v-8h8"/></svg></div><h3><span class="z">随机化形</span><span class="e">Transform</span></h3><p><span class="z">每升一级随机化为新物种，换上全套新技能。</span><span class="e">Every level-up rolls a new species with a whole new kit.</span></p></div>
+      <div class="st" style="--c:#ff7a5a"><div class="ic"><svg viewBox="0 0 48 48"><path d="M26 4L12 26h11l-3 18 16-24H25z"/></svg></div><h3><span class="z">大灾变</span><span class="e">Cataclysm</span></h3><p><span class="z">5 名英雄到 13 级，或你到 13 级，天地失序。</span><span class="e">Five heroes at level 13 — or you — and the world breaks.</span></p></div>
+      <div class="st" style="--c:#ffe7a8"><div class="ic"><svg viewBox="0 0 48 48"><path d="M14 8h20v10a10 10 0 0 1-20 0z"/><path d="M14 12H7c0 6 3 9 8 9M34 12h7c0 6-3 9-8 9"/><path d="M24 28v8M16 42h16M18 36h12"/></svg></div><h3><span class="z">最后存活者胜</span><span class="e">Last One Standing</span></h3><p><span class="z">此后死亡即淘汰，活到最后的人登顶。</span><span class="e">From then on, death is elimination. Outlast everyone.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 关键规则 -->
+<section id="rules">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">贰</div><div><span class="sub">Key Rules</span><h2><span class="z">关键游玩规则</span><span class="e">Key Rules</span></h2><p><span class="z">以当前版本（第十三版）数值为准。</span><span class="e">Numbers match the current build (v13).</span></p></div></div>
+    <div class="grid g3 rules">
+      <div class="card rule rv"><h3><span class="z">十人混战</span><span class="e">Ten on One Island</span></h3><p><span class="z">1 名玩家 + 9 名 AI（观战时为 10 名 AI）。分组出生在四个子地图的中心：中山 4 人，北山、西山、东山各 2 人。AI 各有激进、稳健、偷袭、发育等性格。</span><span class="e">You plus 9 AI heroes (10 AI when spectating). Spawns are grouped at the hearts of four regions: 4 in the Central Mountains, 2 each in the North, West and East. Every AI has a temperament — aggressive, steady, ambusher or farmer.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">成长期不能攻击玩家</span><span class="e">No PvP While Growing</span></h3><p><span class="z">大灾变降临前，英雄之间无法造成任何伤害：技能、召唤物与反伤都会跳过敌方英雄。变强只能靠打野、占塔与装备。</span><span class="e">Before the Cataclysm, heroes deal no damage to one another — skills, summons and reflected damage all skip enemy heroes. Power comes from hunting, towers and gear.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">击杀即得经验</span><span class="e">Kills Give XP</span></h3><p><span class="z">获得最后一击得该生物的全额经验；900 范围内的其他英雄各得 1/4。等级高于你的野怪给得更多，变异野怪经验 ×3。</span><span class="e">The last hit earns the full XP. Every other hero within 900 range gets 1/4. Wild creatures above your level give more; mutants give ×3.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">击杀回血</span><span class="e">Kills Heal</span></h3><p><span class="z">最后一击回复被杀者最大生命的 4%–10%（随机），不超过自身上限。野怪、变异、首领、召唤物、英雄一律有效；旁观者不回血。</span><span class="e">A last hit heals you for a random 4–10% of the victim's max HP, capped at your own max. Works on every kill — wild, mutant, boss, summon or hero. Bystanders don't heal.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">野怪按时解锁</span><span class="e">Wilds Unlock Over Time</span></h3><p><span class="z">开局只刷新 1–3 级野怪，之后每 2 分钟解锁高一级：可刷新的最高等级 = 3 + ⌊对局秒数 ÷ 120⌋。</span><span class="e">At the start only level 1–3 wilds spawn; one more level unlocks every 2 minutes: max level = 3 + ⌊seconds ÷ 120⌋.</span></p><p><span class="z">6:00 起出现<b>变异物种</b>（6–10 级），四处游走、主动追击玩家，击杀可能掉落装备。</span><span class="e"><b>Mutants</b> (levels 6–10) appear from 6:00. They roam, hunt players on sight, and may drop gear.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">每级随机化形</span><span class="e">A New Species Every Level</span></h3><p><span class="z">等级 1–15。每升一级，从可进化的物种中随机抽一种（同类别或跨类别），立即化形并获得全套新技能，不暂停、不选卡。</span><span class="e">Levels 1–15. Each level-up rolls a random eligible species — same class or not — and you transform on the spot with a full new kit. No pause, no picking.</span></p><p><span class="z">技能槽解锁：Q W 1 级 · E 4 级 · R 8 级 · C 11 级。</span><span class="e">Skill slots: Q W at 1 · E at 4 · R at 8 · C at 11.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">成长期死亡</span><span class="e">Dying While Growing</span></h3><p><span class="z">不掉级，本级经验清零；复活时随机换成同阶的另一个物种。</span><span class="e">You keep your level but lose this level's XP, and respawn as a random other species of the same tier.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">12 级暴露位置</span><span class="e">Revealed at Level 12</span></h3><p><span class="z">任何英雄到 12 级起，位置对所有人可见，无视迷雾、草丛与隐身；小地图上显示其头像。</span><span class="e">From level 12 a hero is visible to everyone — through fog, brush and stealth — with a portrait on the minimap.</span></p></div>
+      <div class="card rule red rv"><h3><span class="z">大灾变降临</span><span class="e">When the Cataclysm Falls</span></h3><p><span class="z">存活英雄中有 <b>5 名到 13 级</b>，或<b>你本人到 13 级</b>，满足其一即降临（观战只看前一条）。13 级最早 10:00 才能达成；15:00 仍未触发则按时降临。</span><span class="e">It falls when <b>five living heroes reach level 13</b>, or when <b>you</b> do (spectating uses the first rule only). Level 13 opens at 10:00 at the earliest; if nothing has triggered by 15:00, it falls anyway.</span></p></div>
+      <div class="card rule red rv"><h3><span class="z">大灾变之后</span><span class="e">After the Cataclysm</span></h3><p><span class="z">英雄可以互相攻击，<b>死亡即淘汰</b>（尚未化终极形态者有一次残魂复生）。中立生物全体狂暴，6 分钟后灵潮收圈。最后存活者胜。</span><span class="e">Heroes may fight, and <b>death is elimination</b> (those not yet in an ultimate form get one soul-remnant revival). All neutrals go berserk; the Spirit Tide starts closing 6 minutes later. Last one standing wins.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">13–15 级终极形态</span><span class="e">Ultimate Forms, Lv 13–15</span></h3><p><span class="z">14 种终极形态：饕餮、青龙、九尾狐、玄武、朱雀、应龙、鲲鹏……体型显著放大，各带超大招；14、15 级随机获得超大招强化。</span><span class="e">Fourteen ultimate forms — Taotie, Azure Dragon, Nine-tailed Fox, Black Tortoise, Vermilion Bird, Winged Dragon, Kunpeng… Larger, with ultimate skills that get random upgrades at 14 and 15.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">装备与灵市</span><span class="e">Gear &amp; Spirit Markets</span></h3><p><span class="z">53 件装备、6 格装备栏，可合成升级。在灵市附近按 <kbd>B</kbd> 购买；灵石来自击杀、瞭望台与自然增长；变异野怪会掉落装备。</span><span class="e">53 items in 6 slots, upgradable by combining. Press <kbd>B</kbd> near a Spirit Market to shop. Spirit stones come from kills, towers and a steady trickle; mutants drop gear.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">瞭望台</span><span class="e">Watchtowers</span></h3><p><span class="z">独自站上 5 秒即占领：获得约 2800 范围的大视野（不受高地遮挡），每秒产出灵石。他人可以抢夺。</span><span class="e">Stand on one alone for 5 seconds to take it: about 2800 range of vision that sees over high ground, plus spirit stones every second. Others can seize it.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">泉水</span><span class="e">Springs</span></h3><p><span class="z">灵泉：站在泉中每秒回复 4% 生命与灵力。生命之泉每秒回复 6% 最大生命，魔法之泉每秒回复 8% 最大灵力；3 秒内受过伤害时效果降为 35%。</span><span class="e">Spirit springs heal 4% HP and energy per second while you stand in them. Life springs restore 6% max HP/s, mana springs 8% max energy/s; if you were hit in the last 3 s, only 35% applies.</span></p></div>
+      <div class="card rule rv"><h3><span class="z">随机事件与「查看」</span><span class="e">Events &amp; “View”</span></h3><p><span class="z">天陨、灵息丰年、兽潮、灵雨与天气变化都会弹出提示，旁边的「查看」按钮（或按 <kbd>V</kbd>）让镜头平滑移到事件地点；全局事件则打开说明卡。</span><span class="e">Meteors, Spirit Blooms, stampedes, Spirit Rain and weather shifts pop up with a “View” button (or <kbd>V</kbd>) that glides the camera there; global events open an info card.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 操作说明 -->
+<section class="alt" id="controls">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">叁</div><div><span class="sub">Controls</span><h2><span class="z">操作说明</span><span class="e">Controls</span></h2><p><span class="z">电脑默认右键操作，可在设置里换成 WASD；手机横屏触控。</span><span class="e">PC defaults to right-click control (WASD optional in settings); mobile is landscape touch.</span></p></div></div>
+    <div class="ctl">
+      <div class="card rv">
+        <h3><span class="z">电脑 · 键鼠</span><span class="e">PC · Mouse &amp; Keyboard</span></h3>
+        <table class="keys">
+          <tr><td><kbd>右键</kbd></td><td><span class="z">移动；点中敌人即攻击</span><span class="e">Move; right-click a foe to attack</span></td></tr>
+          <tr><td><kbd>A</kbd> · <kbd>S</kbd></td><td><span class="z">朝鼠标处攻击移动 · 停止</span><span class="e">Attack-move to cursor · Stop</span></td></tr>
+          <tr><td><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd><kbd>C</kbd></td><td><span class="z">施放技能（按等级解锁）</span><span class="e">Cast skills (unlock by level)</span></td></tr>
+          <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td><span class="z">使用装备</span><span class="e">Use items</span></td></tr>
+          <tr><td><kbd>B</kbd></td><td><span class="z">在灵市附近打开商店</span><span class="e">Open the shop near a Spirit Market</span></td></tr>
+          <tr><td><kbd>T</kbd></td><td><span class="z">在灵穴旁传送（引导 2 秒，冷却 45 秒）</span><span class="e">Teleport at a spirit portal (2 s channel, 45 s cooldown)</span></td></tr>
+          <tr><td><kbd>V</kbd></td><td><span class="z">查看最近一条事件</span><span class="e">View the latest event</span></td></tr>
+          <tr><td><kbd>空格</kbd> · <kbd>滚轮</kbd></td><td><span class="z">镜头回到自己 · 缩放</span><span class="e">Recenter camera · Zoom</span></td></tr>
+          <tr><td><kbd>Tab</kbd> · <kbd>M</kbd></td><td><span class="z">记分与进化图谱 · 大地图</span><span class="e">Scores &amp; evolution tree · World map</span></td></tr>
+          <tr><td><kbd>Esc</kbd></td><td><span class="z">暂停与设置（画质、音量、操作方式、语言）</span><span class="e">Pause &amp; settings (graphics, audio, controls, language)</span></td></tr>
+          <tr><td><kbd>WASD</kbd></td><td><span class="z">WASD 模式：WASD 移动、左键攻击，技能 W 改为左 Shift</span><span class="e">WASD mode: move with WASD, left-click to attack, skill W moves to Left Shift</span></td></tr>
+          <tr><td><kbd>Enter</kbd> · <kbd>V</kbd></td><td><span class="z">标题页：进入游玩 · 进入观战</span><span class="e">Title screen: Play · Spectate</span></td></tr>
+        </table>
+      </div>
+      <div class="card touch rv">
+        <h3><span class="z">手游 · 触控</span><span class="e">Mobile · Touch</span> <small><span class="z">横屏</span><span class="e">landscape</span></small></h3>
+<!--M:mobile-->
+<figure class="mobfig"><a class="fr" href="assets/gif/g11_mobile.webp" data-lb="assets/gif/g11_mobile.webp"><img src="assets/gif/g11_mobile.webp" alt="手游版触控" loading="lazy" decoding="async" width="800" height="370"></a><figcaption><span class="z">手游版横屏操作：左手虚拟摇杆移动，右手拖动技能键瞄准、轻点智能施法、按住攻击键（白点为示意的手指位置）。</span><span class="e">Mobile landscape controls: a virtual stick on the left, drag-to-aim and tap-to-cast skills and a hold-to-attack button on the right (white dots mark finger positions).</span></figcaption></figure>
+<!--/M:mobile-->
+        <svg viewBox="0 0 844 390" role="img" aria-label="手游触控示意 / Touch layout">
+          <defs><radialGradient id="gA" cx=".5" cy=".4"><stop offset="0" stop-color="#e46a4e"/><stop offset="1" stop-color="#9c2c1b"/></radialGradient></defs>
+          <rect x="6" y="6" width="832" height="378" rx="38" fill="none" stroke="#d8b46a" stroke-opacity=".45" stroke-width="3"/>
+          <g fill="none" stroke="#9fd08a" stroke-opacity=".18"><path d="M120 120q60-40 120 0t120 0 120 0 120 0"/><path d="M80 300q80-30 160 0t160 0"/></g>
+          <!-- 顶栏与头像 -->
+          <rect x="40" y="28" width="170" height="56" rx="8" fill="#1a1510" fill-opacity=".85" stroke="#d8b46a" stroke-opacity=".4"/>
+          <rect x="96" y="40" width="104" height="12" rx="3" fill="#3fbf6e"/><rect x="96" y="58" width="104" height="9" rx="3" fill="#3a7ee0"/>
+          <polygon points="66,36 86,46 86,70 66,80 46,70 46,46" fill="#3a3020" stroke="#d8b46a"/>
+          <rect x="330" y="22" width="184" height="34" rx="8" fill="#1a1510" fill-opacity=".85" stroke="#d8b46a" stroke-opacity=".4"/>
+          <text x="422" y="45" text-anchor="middle" fill="#efe3c8" font-size="16" class="z">成长期 13 级英雄 0/5</text><text x="422" y="45" text-anchor="middle" fill="#efe3c8" font-size="15" class="e">Growth · Lv13 heroes 0/5</text>
+          <!-- 小地图与菜单 -->
+          <rect x="688" y="70" width="112" height="100" rx="6" fill="#152230" stroke="#d8b46a" stroke-opacity=".6"/>
+          <circle cx="744" cy="120" r="30" fill="#24402e"/><circle cx="744" cy="120" r="5" fill="#3fa8ff"/>
+          <rect x="752" y="22" width="48" height="38" rx="6" fill="#1a1510" stroke="#d8b46a" stroke-opacity=".6"/><path d="M764 34h24M764 41h24M764 48h24" stroke="#efe3c8" stroke-width="3"/>
+          <rect x="686" y="22" width="58" height="38" rx="6" fill="#1a1510" stroke="#7fb8e6" stroke-opacity=".6"/><path d="M700 41l7-9 7 9-7 9z" fill="#5fd0ff"/><text x="730" y="47" fill="#efe3c8" font-size="15" text-anchor="middle">0</text>
+          <!-- 摇杆 -->
+          <circle cx="132" cy="290" r="66" fill="#000" fill-opacity=".22" stroke="#efe3c8" stroke-opacity=".35" stroke-width="2"/>
+          <circle cx="150" cy="276" r="28" fill="#d8b46a" fill-opacity=".55" stroke="#f3d99a"/>
+          <!-- 攻击键与技能扇 -->
+          <circle cx="754" cy="306" r="44" fill="url(#gA)" stroke="#f0c090" stroke-width="3"/>
+          <text x="754" y="316" text-anchor="middle" fill="#fff" font-size="28" font-weight="700" class="z">攻</text><text x="754" y="314" text-anchor="middle" fill="#fff" font-size="18" font-weight="700" class="e">ATK</text>
+          <g fill="#211a12" stroke="#d8b46a" stroke-width="2"><circle cx="652" cy="336" r="27"/><circle cx="642" cy="272" r="27"/><circle cx="672" cy="214" r="27"/><circle cx="728" cy="186" r="27"/><circle cx="790" cy="190" r="27"/></g>
+          <g fill="#f3d99a" font-size="18" font-weight="700" text-anchor="middle"><text x="652" y="342">Q</text><text x="642" y="278">W</text><text x="672" y="220">E</text><text x="728" y="192">R</text><text x="790" y="196">C</text></g>
+          <!-- 瞄准示意 -->
+          <path d="M422 230l120-56" stroke="#ffcf7a" stroke-width="3" stroke-dasharray="8 7"/><circle cx="548" cy="171" r="24" fill="#ffcf7a" fill-opacity=".15" stroke="#ffcf7a"/>
+          <circle cx="422" cy="232" r="16" fill="#3fa8ff" fill-opacity=".35" stroke="#3fa8ff" stroke-width="3"/>
+          <!-- 标注 -->
+          <g font-size="15" fill="#f3d99a">
+            <text x="132" y="378" text-anchor="middle" class="z">① 左下摇杆移动</text><text x="132" y="378" text-anchor="middle" class="e">① Joystick: move</text>
+            <text x="754" y="372" text-anchor="middle" class="z">② 攻击键 · 长按连击</text><text x="760" y="372" text-anchor="middle" class="e">② Attack · hold</text>
+            <text x="560" y="140" text-anchor="middle" class="z">③ 拖动技能键瞄准</text><text x="560" y="140" text-anchor="middle" class="e">③ Drag a skill to aim</text>
+            <text x="672" y="102" text-anchor="end" class="z">④ 菜单与小地图</text><text x="672" y="102" text-anchor="end" class="e">④ Menu &amp; minimap</text>
+            <text x="300" y="300" text-anchor="middle" class="z">⑤ 双指缩放 · 单指拖空地移镜</text><text x="300" y="300" text-anchor="middle" class="e">⑤ Pinch zoom · drag to pan</text>
+          </g>
+        </svg>
+        <ul class="z">
+          <li><b>摇杆</b>：在左下区域任意处按下即以该点为中心，松手停止。</li>
+          <li><b>攻击键</b>：自动锁定最近的敌对目标，长按持续攻击；轻点敌对单位也会攻击它。</li>
+          <li><b>技能 Q W E R C</b>：轻点为智能施法（自动选目标或方向）；拖动显示射程与指示线，拖回中心取消。冷却、充能与灵力不足都直接显示在按钮上。</li>
+          <li><b>右上「≡」</b>：灵市、排名、记分、图谱、大地图、设置、全屏；点灵石读数也能开灵市。靠近灵穴会出现「传送」按钮。</li>
+          <li><b>镜头</b>：双指缩放，单指拖空地或拖小地图临时移镜，松手后回到自己。竖屏时会提示横屏。</li>
+        </ul>
+        <ul class="e">
+          <li><b>Joystick</b>: press anywhere in the lower-left area to center it there; release to stop.</li>
+          <li><b>Attack</b>: locks the nearest hostile target; hold to keep attacking. Tapping a hostile unit also attacks it.</li>
+          <li><b>Skills Q W E R C</b>: tap for smart-cast (auto target or direction); drag to aim with range and guide lines; drag back to the center to cancel. Cooldowns, charges and low energy show on the buttons.</li>
+          <li><b>“≡” menu</b> (top right): shop, ranking, scores, evolution tree, map, settings, fullscreen. Tap your spirit stones to shop. A “Teleport” button appears near portals.</li>
+          <li><b>Camera</b>: pinch to zoom; drag empty ground or the minimap to look around, and it springs back to you. Portrait mode asks you to rotate.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 四大类别 -->
+<section id="habs">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">肆</div><div><span class="sub">Four Classes</span><h2><span class="z">四大类别</span><span class="e">Four Classes</span></h2><p><span class="z">每个物种归入一类，类别决定你怎么走、怎么打、在哪里强。</span><span class="e">Every species belongs to one class — it decides where you go, how you fight and where you shine.</span></p></div></div>
+    <div class="grid g4">
+      <div class="card hab rv" style="--c:#d8ae6c"><div class="glyph">陆</div><span class="en-n">Land</span><h3><span class="z">陆行</span><span class="e">Landstrider</span></h3><p><span class="z">生命与护甲高，擅长近战与冲撞，是正面交锋的中坚。</span><span class="e">High HP and armor; built for melee and charges. The backbone of any brawl.</span></p><div class="ex"><span class="z">代表：<b>苍狼 · 云象 · 刑天 · 美猴王</b></span><span class="e">e.g. <b>Grey Wolf · Cloud Elephant · Xingtian · Monkey King</b></span></div></div>
+      <div class="card hab rv" style="--c:#4aa8ec"><div class="glyph">水</div><span class="en-n">Water</span><h3><span class="z">水栖</span><span class="e">Tidekin</span></h3><p><span class="z">水中极快且持续回复，浪潮控场；上陆后显著减速。</span><span class="e">Blazing fast and regenerating in water, controlling with waves — but slow on land.</span></p><div class="ex"><span class="z">代表：<b>鲛人 · 修蛇 · 鲲 · 玄武</b></span><span class="e">e.g. <b>Merfolk Warden · Xiushe · Kun · Black Tortoise</b></span></div></div>
+      <div class="card hab rv" style="--c:#9ad8ff"><div class="glyph">羽</div><span class="en-n">Air</span><h3><span class="z">飞羽</span><span class="e">Skywing</span></h3><p><span class="z">无视地形飞越山海，远程与俯冲；生命偏低，只有远程攻击、技能与高阶近战打得到。</span><span class="e">Fly over any terrain, strike from range or dive. Fragile — only ranged attacks, skills and high-tier melee can reach them.</span></p><div class="ex"><span class="z">代表：<b>青隼 · 帝江 · 朱雀 · 鲲鹏</b></span><span class="e">e.g. <b>Azure Falcon · Dijiang · Vermilion Bird · Kunpeng</b></span></div></div>
+      <div class="card hab rv" style="--c:#66c86a"><div class="glyph">林</div><span class="en-n">Forest</span><h3><span class="z">森栖</span><span class="e">Grovewalker</span></h3><p><span class="z">穿行树林，林中隐身并回复，伏击暴击；离开林地会变弱。</span><span class="e">Slip through woods, vanish and heal among trees, crit from ambush — weaker out in the open.</span></p><div class="ex"><span class="z">代表：<b>影狐 · 山鬼 · 古树灵 · 九尾狐</b></span><span class="e">e.g. <b>Shade Fox · Mountain Wraith · Elder Treefolk · Nine-tailed Fox</b></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 图鉴墙 -->
+<section class="alt" id="dex">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">伍</div><div><span class="sub">Bestiary</span><h2><span class="z">物种与奇幻诸族图鉴</span><span class="e">Beasts &amp; Fantastic Folk</span></h2><p><span class="z">全部 82 种可化形态：野兽、奇幻诸族与终极形态。名称与阶位直接取自游戏数据。</span><span class="e">All 82 playable forms — beasts, fantastic folk and ultimates, straight from the game data.</span></p></div></div>
+    <div class="dex-tabs rv">
+      <button data-f="all" aria-pressed="true"><span class="z">全部</span><span class="e">All</span></button>
+      <button data-f="beast" aria-pressed="false"><span class="z">野兽</span><span class="e">Beasts</span></button>
+      <button data-f="fan" aria-pressed="false"><span class="z">奇幻诸族 ✦</span><span class="e">Fantastic ✦</span></button>
+      <button data-f="ult" aria-pressed="false"><span class="z">终极形态</span><span class="e">Ultimates</span></button>
+      <button data-f="l" aria-pressed="false"><span class="z">陆行</span><span class="e">Land</span></button>
+      <button data-f="w" aria-pressed="false"><span class="z">水栖</span><span class="e">Water</span></button>
+      <button data-f="a" aria-pressed="false"><span class="z">飞羽</span><span class="e">Air</span></button>
+      <button data-f="f" aria-pressed="false"><span class="z">森栖</span><span class="e">Forest</span></button>
+    </div>
+    <div class="dex">
+<!--M:dex-->
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">萤蚕</span><span class="e">Glowgrub</span></b><i class="z">Glowgrub</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">砂蛛</span><span class="e">Sandleaper</span></b><i class="z">Sandleaper</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">苔螺</span><span class="e">Mosswhorl</span></b><i class="z">Mosswhorl</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">独角甲</span><span class="e">Hornbeetle</span></b><i class="z">Hornbeetle</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">火螈</span><span class="e">Emberkin Newt</span></b><i class="z">Emberkin Newt</i></div>
+<div class="sp beast" data-h="a" style="--c:var(--a)"><u><span class="z">1 阶</span><span class="e">T1</span></u><b><span class="z">雀雏</span><span class="e">Fluffling</span></b><i class="z">Fluffling</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">2 阶</span><span class="e">T2</span></u><b><span class="z">赤颚蚁</span><span class="e">Redjaw Ant</span></b><i class="z">Redjaw Ant</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">2 阶</span><span class="e">T2</span></u><b><span class="z">林鼩</span><span class="e">Thicket Shrew</span></b><i class="z">Thicket Shrew</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">2 阶</span><span class="e">T2</span></u><b><span class="z">绒角兔</span><span class="e">Fuzzhorn Hare</span></b><i class="z">Fuzzhorn Hare</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">3 阶</span><span class="e">T3</span></u><b><span class="z">斑尾狸</span><span class="e">Ringtail Civet</span></b><i class="z">Ringtail Civet</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">3 阶</span><span class="e">T3</span></u><b><span class="z">刺甲猬</span><span class="e">Spineback</span></b><i class="z">Spineback</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">3 阶</span><span class="e">T3</span></u><b><span class="z">苔甲龟</span><span class="e">Mossback Tortoise</span></b><i class="z">Mossback Tortoise</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">影狐</span><span class="e">Shade Fox</span></b><i class="z">Shade Fox</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">山獾</span><span class="e">Ridge Badger</span></b><i class="z">Ridge Badger</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">斑鹿</span><span class="e">Dapple Deer</span></b><i class="z">Dapple Deer</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">鳞鲶</span><span class="e">Scale Catfish</span></b><i class="z">Scale Catfish</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">苍狼</span><span class="e">Grey Wolf</span></b><i class="z">Grey Wolf</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">赤猴</span><span class="e">Ember Macaque</span></b><i class="z">Ember Macaque</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">盘角羊</span><span class="e">Curlhorn Ram</span></b><i class="z">Curlhorn Ram</i></div>
+<div class="sp beast" data-h="a" style="--c:var(--a)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">青隼</span><span class="e">Azure Falcon</span></b><i class="z">Azure Falcon</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">云豹</span><span class="e">Cloud Leopard</span></b><i class="z">Cloud Leopard</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">玄熊</span><span class="e">Ink Bear</span></b><i class="z">Ink Bear</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">铁角犀</span><span class="e">Ironhorn Rhino</span></b><i class="z">Ironhorn Rhino</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">火鬣</span><span class="e">Cinder Hyena</span></b><i class="z">Cinder Hyena</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">山魈</span><span class="e">Mandrill Sage</span></b><i class="z">Mandrill Sage</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">云象</span><span class="e">Cloud Elephant</span></b><i class="z">Cloud Elephant</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">碧鳄</span><span class="e">Jade Crocodile</span></b><i class="z">Jade Crocodile</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">雪虎</span><span class="e">Snow Tiger</span></b><i class="z">Snow Tiger</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">岩蜥</span><span class="e">Basalt Monitor</span></b><i class="z">Basalt Monitor</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">玉角麟</span><span class="e">Jadehorn Kirin</span></b><i class="z">Jadehorn Kirin</i></div>
+<div class="sp beast" data-h="a" style="--c:var(--a)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">雷鹫</span><span class="e">Thunder Vulture</span></b><i class="z">Thunder Vulture</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">猰貐</span><span class="e">Yayu</span></b><i class="z">Yayu</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">修蛇</span><span class="e">Xiushe</span></b><i class="z">Xiushe</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">甲背兽</span><span class="e">Bastion Beast</span></b><i class="z">Bastion Beast</i></div>
+<div class="sp beast" data-h="a" style="--c:var(--a)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">穷奇</span><span class="e">Qiongqi</span></b><i class="z">Qiongqi</i></div>
+<div class="sp beast" data-h="l" style="--c:var(--l)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">梼杌</span><span class="e">Taowu</span></b><i class="z">Taowu</i></div>
+<div class="sp beast" data-h="f" style="--c:var(--f)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">霜角麋</span><span class="e">Frostantler Elk</span></b><i class="z">Frostantler Elk</i></div>
+<div class="sp beast" data-h="w" style="--c:var(--w)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">鲲</span><span class="e">Kun</span></b><i class="z">Kun</i></div>
+<div class="sp fan" data-h="a" style="--c:var(--a)"><u><span class="z">3 阶</span><span class="e">T3</span></u><b><span class="z">人面鸮</span><span class="e">Facewing Owl</span></b><i class="z">Facewing Owl</i></div>
+<div class="sp fan" data-h="w" style="--c:var(--w)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">鲛人</span><span class="e">Merfolk Warden</span></b><i class="z">Merfolk Warden</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">菌伞魔</span><span class="e">Sporecap Fiend</span></b><i class="z">Sporecap Fiend</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">4 阶</span><span class="e">T4</span></u><b><span class="z">僵尸</span><span class="e">Hopping Corpse</span></b><i class="z">Hopping Corpse</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">石灵傀</span><span class="e">Runestone Golem</span></b><i class="z">Runestone Golem</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">冰魄傀</span><span class="e">Rime Colossus</span></b><i class="z">Rime Colossus</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">狐面巫</span><span class="e">Foxmask Shaman</span></b><i class="z">Foxmask Shaman</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">林巨魔</span><span class="e">Moss Troll</span></b><i class="z">Moss Troll</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">画皮鬼</span><span class="e">Painted Skin</span></b><i class="z">Painted Skin</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">5 阶</span><span class="e">T5</span></u><b><span class="z">傩面巫</span><span class="e">Nuo Mask Shaman</span></b><i class="z">Nuo Mask Shaman</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">双首巨魔</span><span class="e">Twinhead Ogre</span></b><i class="z">Twinhead Ogre</i></div>
+<div class="sp fan" data-h="a" style="--c:var(--a)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">鹰身妖</span><span class="e">Harpy</span></b><i class="z">Harpy</i></div>
+<div class="sp fan" data-h="w" style="--c:var(--w)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">夜叉</span><span class="e">Yaksha</span></b><i class="z">Yaksha</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">食人魔</span><span class="e">Ogre Butcher</span></b><i class="z">Ogre Butcher</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">6 阶</span><span class="e">T6</span></u><b><span class="z">狐仙</span><span class="e">Fox Immortal</span></b><i class="z">Fox Immortal</i></div>
+<div class="sp fan" data-h="w" style="--c:var(--w)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">蛇尾巫</span><span class="e">Serpent Witch</span></b><i class="z">Serpent Witch</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">人身马</span><span class="e">Centaur Outrider</span></b><i class="z">Centaur Outrider</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">山鬼</span><span class="e">Mountain Wraith</span></b><i class="z">Mountain Wraith</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">无常</span><span class="e">Soul Reaper</span></b><i class="z">Soul Reaper</i></div>
+<div class="sp fan" data-h="w" style="--c:var(--w)"><u><span class="z">7 阶</span><span class="e">T7</span></u><b><span class="z">雪女</span><span class="e">Snow Maiden</span></b><i class="z">Snow Maiden</i></div>
+<div class="sp fan" data-h="f" style="--c:var(--f)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">古树灵</span><span class="e">Elder Treefolk</span></b><i class="z">Elder Treefolk</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">炎魔灵</span><span class="e">Magma Fiend</span></b><i class="z">Magma Fiend</i></div>
+<div class="sp fan" data-h="w" style="--c:var(--w)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">白蛇仙</span><span class="e">White Serpent</span></b><i class="z">White Serpent</i></div>
+<div class="sp fan" data-h="a" style="--c:var(--a)"><u><span class="z">8 阶</span><span class="e">T8</span></u><b><span class="z">雷法天师</span><span class="e">Thunder Taoist</span></b><i class="z">Thunder Taoist</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">刑天</span><span class="e">Xingtian</span></b><i class="z">Xingtian</i></div>
+<div class="sp fan" data-h="a" style="--c:var(--a)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">帝江</span><span class="e">Dijiang</span></b><i class="z">Dijiang</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">9 阶</span><span class="e">T9</span></u><b><span class="z">骨巫王</span><span class="e">Ossuary Lich</span></b><i class="z">Ossuary Lich</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">魃骨将</span><span class="e">Drought Bonelord</span></b><i class="z">Drought Bonelord</i></div>
+<div class="sp fan" data-h="l" style="--c:var(--l)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">美猴王</span><span class="e">Monkey King</span></b><i class="z">Monkey King</i></div>
+<div class="sp fan" data-h="a" style="--c:var(--a)"><u><span class="z">10 阶</span><span class="e">T10</span></u><b><span class="z">星官术士</span><span class="e">Star Magus</span></b><i class="z">Star Magus</i></div>
+<div class="sp ult" data-h="l" style="--c:var(--l)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">饕餮</span><span class="e">Taotie</span></b><i class="z">Taotie</i></div>
+<div class="sp ult" data-h="a" style="--c:var(--a)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">青龙</span><span class="e">Azure Dragon</span></b><i class="z">Azure Dragon</i></div>
+<div class="sp ult" data-h="f" style="--c:var(--f)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">九尾狐</span><span class="e">Nine-tailed Fox</span></b><i class="z">Nine-tailed Fox</i></div>
+<div class="sp ult" data-h="w" style="--c:var(--w)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">玄武</span><span class="e">Black Tortoise</span></b><i class="z">Black Tortoise</i></div>
+<div class="sp ult" data-h="a" style="--c:var(--a)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">朱雀</span><span class="e">Vermilion Bird</span></b><i class="z">Vermilion Bird</i></div>
+<div class="sp ult" data-h="l" style="--c:var(--l)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">狰</span><span class="e">Zheng</span></b><i class="z">Zheng</i></div>
+<div class="sp ult" data-h="l" style="--c:var(--l)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">夔牛</span><span class="e">Kui Ox</span></b><i class="z">Kui Ox</i></div>
+<div class="sp ult" data-h="a" style="--c:var(--a)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">鲲鹏</span><span class="e">Kunpeng</span></b><i class="z">Kunpeng</i></div>
+<div class="sp ult" data-h="w" style="--c:var(--w)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">玄溟鲸</span><span class="e">Abyssal Whale</span></b><i class="z">Abyssal Whale</i></div>
+<div class="sp ult" data-h="w" style="--c:var(--w)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">应龙</span><span class="e">Winged Dragon</span></b><i class="z">Winged Dragon</i></div>
+<div class="sp ult" data-h="f" style="--c:var(--f)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">相柳</span><span class="e">Xiangliu</span></b><i class="z">Xiangliu</i></div>
+<div class="sp ult" data-h="f" style="--c:var(--f)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">白泽</span><span class="e">Baize</span></b><i class="z">Baize</i></div>
+<div class="sp ult" data-h="a" style="--c:var(--a)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">毕方</span><span class="e">Bifang</span></b><i class="z">Bifang</i></div>
+<div class="sp ult" data-h="f" style="--c:var(--f)"><u><span class="z">终</span><span class="e">ULT</span></u><b><span class="z">天狗</span><span class="e">Tiangou</span></b><i class="z">Tiangou</i></div>
+<!--/M:dex-->
+    </div>
+    <div class="legend"><span style="--c:var(--l)"><span class="z">陆行</span><span class="e">Land</span></span><span style="--c:var(--w)"><span class="z">水栖</span><span class="e">Water</span></span><span style="--c:var(--a)"><span class="z">飞羽</span><span class="e">Air</span></span><span style="--c:var(--f)"><span class="z">森栖</span><span class="e">Forest</span></span><span style="--c:var(--gold2)"><span class="z">终 = 终极形态（13–15 级）</span><span class="e">ULT = ultimate form (Lv 13–15)</span></span></div>
+  </div>
+</section>
+
+<!-- 技能机制 -->
+<section id="mech">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">陆</div><div><span class="sub">Skill Mechanics</span><h2><span class="z">技能机制</span><span class="e">Skill Mechanics</span></h2><p><span class="z">约 50 种机制原语拼成 410 个主动技能；每个物种至少 2 个招牌机制，终极形态至少 3 个。技能名与特效全部原创。</span><span class="e">About 50 mechanic primitives build 410 active skills. Every species has at least 2 signature mechanics, ultimates at least 3. All names and effects are original.</span></p></div></div>
+    <div class="shots mechshots">
+<!--M:mechgifs-->
+<figure class="rv"><a class="fr" href="assets/gif/g03_mech_a.webp" data-lb="assets/gif/g03_mech_a.webp"><img src="assets/gif/g03_mech_a.webp" alt="机制技能 · 钩拉、镜阵、时间结界、冰路" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">机制技能 · 钩拉、镜阵、时间结界、冰路</span><span class="e">Mechanics: Hook, Mirror Maze, Time Lock, Ice Path</span></b><span class="z">无常甩出勾魂索把猎物拽回，帝江先立镜阵困敌、再展开时间结界冻结全场，骨巫王铺出冰路。</span><span class="e">A hook drags prey back, Dijiang traps foes in a mirror maze and freezes them in a time field, and the Bone Lich lays an ice path.</span></figcaption></figure>
+<figure class="rv"><a class="fr" href="assets/gif/g04_mech_b.webp" data-lb="assets/gif/g04_mech_b.webp"><img src="assets/gif/g04_mech_b.webp" alt="机制技能 · 分身与换位" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">机制技能 · 分身与换位</span><span class="e">Mechanics: Clones &amp; Swaps</span></b><span class="z">美猴王化出身外身，再驾筋斗云与目标换位，接如意金箍连环地裂。</span><span class="e">The Monkey King splits into clones, swaps places by cloud-somersault, then cracks the earth with his staff.</span></figcaption></figure>
+<!--/M:mechgifs-->
+    </div>
+    <div class="grid g3">
+      <div class="card mech rv" style="--c:#ffb86a"><div class="media">
+<!--M:mech:hook-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 50h40"/><path d="M54 50c10 0 14-8 14-14s-4-10-9-10"/><circle cx="20" cy="50" r="6"/><path d="M62 26l-4-5m4 5l5-3"/></svg></div>
+<!--/M:mech:hook-->
+</div><div class="bd"><h3><span class="z">钩拉</span><span class="e">Hook</span><small>Hook</small></h3><p><span class="z">甩出飞钩，钩中直线上的第一个单位并拉回身前，可附带眩晕或定身。</span><span class="e">Fling a hook down a line, snag the first unit and haul it to your feet — often with a stun or root.</span></p><div class="who"><span class="z">见于：饕餮、萤蚕、苔甲龟、无常</span><span class="e">Seen on: Taotie, Glowgrub, Mossback Tortoise, Soul Reaper</span></div></div></div>
+      <div class="card mech rv" style="--c:#c8a0ff"><div class="media">
+<!--M:mech:chrono-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="26"/><path d="M40 24v16l10 8"/><circle cx="40" cy="40" r="33" stroke-dasharray="3 6"/></svg></div>
+<!--/M:mech:chrono-->
+</div><div class="bd"><h3><span class="z">时间结界</span><span class="e">Time Lock</span><small>Chrono</small></h3><p><span class="z">圈内除施法者与其召唤物外全部冻结，无视魔免。</span><span class="e">Everything inside the circle freezes except you and your summons — immunity doesn't help.</span></p><div class="who"><span class="z">见于：帝江、雪女</span><span class="e">Seen on: Dijiang, Snow Maiden</span></div></div></div>
+      <div class="card mech rv" style="--c:#9ad8ff"><div class="media">
+<!--M:mech:maze-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 8l28 16v32L40 72 12 56V24z"/><path d="M40 20l18 10v20L40 60 22 50V30z"/><path d="M40 32l8 4v8l-8 4-8-4v-8z"/></svg></div>
+<!--/M:mech:maze-->
+</div><div class="bd"><h3><span class="z">镜阵</span><span class="e">Mirror Maze</span><small>Maze</small></h3><p><span class="z">立起一圈镜壁：阵内的出不去，阵外的进不来；每次撞镜都受伤减速。</span><span class="e">Raise a ring of mirrors: nothing gets in, nothing gets out, and every collision hurts and slows.</span></p><div class="who"><span class="z">见于：帝江、狐仙、冰魄傀</span><span class="e">Seen on: Dijiang, Fox Immortal, Rime Colossus</span></div></div></div>
+      <div class="card mech rv" style="--c:#6fd0c0"><div class="media">
+<!--M:mech:tether-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="18" cy="40" r="8"/><circle cx="62" cy="40" r="8"/><path d="M26 40c6-10 10 10 16 0s10 10 12 0"/></svg></div>
+<!--/M:mech:tether-->
+</div><div class="bd"><h3><span class="z">缚索</span><span class="e">Tether</span><small>Tether</small></h3><p><span class="z">与目标系上一根绳，它走远就被拽回，第一次拽回时重击眩晕。</span><span class="e">Bind yourself to a target; stray too far and it gets yanked back, the first pull landing a stunning blow.</span></p><div class="who"><span class="z">见于：鳞鲶、修蛇、玄武、夜叉</span><span class="e">Seen on: Scale Catfish, Xiushe, Black Tortoise, Yaksha</span></div></div></div>
+      <div class="card mech rv" style="--c:#e0a060"><div class="media">
+<!--M:mech:toss-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 60c10-34 40-44 54-20"/><path d="M68 40l-2-9m2 9l-9 1"/><circle cx="14" cy="62" r="5"/><path d="M58 64h14"/></svg></div>
+<!--/M:mech:toss-->
+</div><div class="bd"><h3><span class="z">抛掷</span><span class="e">Toss</span><small>Toss</small></h3><p><span class="z">抓起身旁的敌人砸向远处，落点范围伤害并眩晕，被抛者同样受伤。</span><span class="e">Grab the nearest foe and hurl it; the landing zone takes damage and stuns, and so does the thrown.</span></p><div class="who"><span class="z">见于：云象、狰、食人魔、石灵傀</span><span class="e">Seen on: Cloud Elephant, Zheng, Ogre Butcher, Runestone Golem</span></div></div></div>
+      <div class="card mech rv" style="--c:#ff8a4a"><div class="media">
+<!--M:mech:tunnel-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M8 46h64"/><path d="M14 46c4 10 12 14 20 14s14-6 18-14"/><path d="M56 46l6-14m-6 14l10-8m-10 8l12-2" /></svg></div>
+<!--/M:mech:tunnel-->
+</div><div class="bd"><h3><span class="z">遁地</span><span class="e">Tunnel</span><small>Tunnel</small></h3><p><span class="z">钻入地下潜行，期间不可选中；在目标脚下破土，击飞一圈敌人。</span><span class="e">Dive underground, untargetable, then burst up beneath the enemy and launch everyone around.</span></p><div class="who"><span class="z">见于：山獾、岩蜥、炎魔灵</span><span class="e">Seen on: Ridge Badger, Basalt Monitor, Magma Fiend</span></div></div></div>
+      <div class="card mech rv" style="--c:#8fd06a"><div class="media">
+<!--M:mech:miasma-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="10"/><circle cx="40" cy="40" r="20" stroke-dasharray="4 4"/><circle cx="40" cy="40" r="30" stroke-dasharray="2 6"/></svg></div>
+<!--/M:mech:miasma-->
+</div><div class="bd"><h3><span class="z">瘴云</span><span class="e">Miasma</span><small>Miasma</small></h3><p><span class="z">放出一团越扩越大的毒云，越久越毒，最终伤害翻倍，云中敌人减速。</span><span class="e">A spreading cloud that grows deadlier over time — up to double damage — and slows all inside.</span></p><div class="who"><span class="z">见于：相柳、白蛇仙、雪女、僵尸</span><span class="e">Seen on: Xiangliu, White Serpent, Snow Maiden, Hopping Corpse</span></div></div></div>
+      <div class="card mech rv" style="--c:#ffd36b"><div class="media">
+<!--M:mech:mine-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M24 52h32l-4-12H28z"/><path d="M40 40V22"/><path d="M34 22h12"/><path d="M28 60l-6 8m30-8l6 8m-18-6v8"/></svg></div>
+<!--/M:mech:mine-->
+</div><div class="bd"><h3><span class="z">符雷</span><span class="e">Talisman Mines</span><small>Mine</small></h3><p><span class="z">在地上埋下符箓，敌人踩中即爆；可储存多次，布成雷阵。</span><span class="e">Bury talismans that blow when stepped on; stack charges to sow a whole minefield.</span></p><div class="who"><span class="z">见于：雷法天师、狐面巫、刺甲猬</span><span class="e">Seen on: Thunder Taoist, Foxmask Shaman, Spineback</span></div></div></div>
+      <div class="card mech rv" style="--c:#7ad08a"><div class="media">
+<!--M:mech:totem-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M32 70V16h16v54"/><path d="M28 16h24"/><circle cx="40" cy="28" r="4"/><path d="M36 44h8m-8 10h8"/><circle cx="40" cy="40" r="30" stroke-dasharray="3 7"/></svg></div>
+<!--/M:mech:totem-->
+</div><div class="bd"><h3><span class="z">图腾</span><span class="e">Totem</span><small>Totem</small></h3><p><span class="z">立起不动的图腾定时对周围施法；再按一次可把它挪到新地点并立即施法。</span><span class="e">Plant a totem that casts on a timer; press again to move it and fire at once.</span></p><div class="who"><span class="z">见于：古树灵、玉角麟、菌伞魔</span><span class="e">Seen on: Elder Treefolk, Jadehorn Kirin, Sporecap Fiend</span></div></div></div>
+      <div class="card mech rv" style="--c:#ff6a7a"><div class="media">
+<!--M:mech:hpswap-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M14 30h44l-8-8m8 8l-8 8"/><path d="M66 50H22l8-8m-8 8l8 8"/></svg></div>
+<!--/M:mech:hpswap-->
+</div><div class="bd"><h3><span class="z">易血</span><span class="e">Life Swap</span><small>HP Swap</small></h3><p><span class="z">与目标交换生命比例：残血时一口吞下对方的元气，翻盘只在一瞬。</span><span class="e">Trade HP percentages with a target — at death's door, steal their vigor and turn the fight.</span></p><div class="who"><span class="z">见于：饕餮、天狗、猰貐</span><span class="e">Seen on: Taotie, Tiangou, Yayu</span></div></div></div>
+      <div class="card mech rv" style="--c:#d8b46a"><div class="media">
+<!--M:mech:dominate-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M20 58c0-12 8-20 20-20s20 8 20 20"/><circle cx="40" cy="26" r="10"/><path d="M40 6v6m-14 2l4 5m24-5l-4 5"/></svg></div>
+<!--/M:mech:dominate-->
+</div><div class="bd"><h3><span class="z">驭兽</span><span class="e">Beast Command</span><small>Dominate</small></h3><p><span class="z">收服一只野兽为己作战，并为它回血增攻；到期或你倒下时它挣脱。</span><span class="e">Bend a wild beast to fight for you, healed and empowered — until time runs out or you fall.</span></p><div class="who"><span class="z">见于：白泽、山鬼、苍狼</span><span class="e">Seen on: Baize, Mountain Wraith, Grey Wolf</span></div></div></div>
+      <div class="card mech rv" style="--c:#ffcf6a"><div class="media">
+<!--M:mech:clone-->
+<div class="ph"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="28" cy="30" r="9"/><path d="M14 62c0-10 6-18 14-18s14 8 14 18"/><circle cx="52" cy="30" r="9" stroke-dasharray="3 4"/><path d="M38 62c0-10 6-18 14-18s14 8 14 18" stroke-dasharray="3 4"/></svg></div>
+<!--/M:mech:clone-->
+</div><div class="bd"><h3><span class="z">幻象分身</span><span class="e">Mirror Images</span><small>Clone</small></h3><p><span class="z">化出同形幻象并解除控制，可随时与幻象换位，真假难辨。</span><span class="e">Split into look-alike illusions, shrug off control, and swap places with any of them at will.</span></p><div class="who"><span class="z">见于：美猴王、影狐、狐面巫</span><span class="e">Seen on: Monkey King, Shade Fox, Foxmask Shaman</span></div></div></div>
+    </div>
+    <div class="more rv"><span class="z">另有：</span><span class="e">Also: </span>
+      <span><span class="z">引力漩涡</span><span class="e">Vortex</span></span><span><span class="z">冰路</span><span class="e">Ice Path</span></span><span><span class="z">回溯</span><span class="e">Rewind</span></span><span><span class="z">定锚</span><span class="e">Anchor</span></span><span><span class="z">拟术</span><span class="e">Mimicry</span></span><span><span class="z">惊惧</span><span class="e">Terror</span></span><span><span class="z">灵魂链接</span><span class="e">Soul Bond</span></span><span><span class="z">法术反射</span><span class="e">Spell Reflect</span></span><span><span class="z">法术窃取</span><span class="e">Spell Steal</span></span><span><span class="z">嘲讽</span><span class="e">Taunt</span></span><span><span class="z">斩杀线</span><span class="e">Execute</span></span><span><span class="z">造墙</span><span class="e">Wall</span></span><span><span class="z">咒印</span><span class="e">Curse Mark</span></span><span><span class="z">剜创</span><span class="e">Wound Rend</span></span><span><span class="z">远狙</span><span class="e">Long Shot</span></span><span><span class="z">断咒</span><span class="e">Spellbreak</span></span><span><span class="z">窃力</span><span class="e">Siphon</span></span><span><span class="z">摄魄</span><span class="e">Soul Harvest</span></span><span><span class="z">裂体</span><span class="e">Split</span></span><span><span class="z">重生</span><span class="e">Rebirth</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- 实机动图 -->
+<section class="alt" id="shots">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">柒</div><div><span class="sub">Gameplay</span><h2><span class="z">实机动图</span><span class="e">Gameplay Clips</span></h2><p><span class="z">全部来自游戏实机录制，点击放大。</span><span class="e">All captured in-game. Click to enlarge.</span></p></div></div>
+    <div class="shots">
+<!--M:shots-->
+<figure class="rv"><a class="fr" href="assets/gif/g01_spawn.webp" data-lb="assets/gif/g01_spawn.webp"><img src="assets/gif/g01_spawn.webp" alt="开局 · 分组出生" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">开局 · 分组出生</span><span class="e">Grouped Spawns</span></b><span class="z">开局时十名英雄分组出生，镜头从祖灵台上空推近到自己的出生地。</span><span class="e">Heroes spawn in groups; the camera glides from the Ancestral Altar down to your own landing spot.</span></figcaption></figure>
+<figure class="rv"><a class="fr" href="assets/gif/g06_ult.webp" data-lb="assets/gif/g06_ult.webp"><img src="assets/gif/g06_ult.webp" alt="终极形态 · 超大招" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">终极形态 · 超大招</span><span class="e">Ultimate Form Super Moves</span></b><span class="z">终极形态朱雀先后释放两记超大招「涅槃」与「焚天火雨」。</span><span class="e">The ultimate-form Vermilion Bird unleashes two super moves: Nirvana and Skyfire Rain.</span></figcaption></figure>
+<figure class="rv"><a class="fr" href="assets/gif/g07_fantasy.webp" data-lb="assets/gif/g07_fantasy.webp"><img src="assets/gif/g07_fantasy.webp" alt="奇幻诸族" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">奇幻诸族</span><span class="e">Fantastic Folk</span></b><span class="z">双首巨魔、刑天、帝江、美猴王、骨巫王、九尾狐、炎魔灵、古树灵、狐仙在夕照下一字排开。</span><span class="e">Two-headed ogre, Xingtian, Dijiang, the Monkey King, the Bone Lich, the nine-tailed fox and more line up at sunset.</span></figcaption></figure>
+<figure class="rv"><a class="fr" href="assets/gif/g10_ui.webp" data-lb="assets/gif/g10_ui.webp"><img src="assets/gif/g10_ui.webp" alt="化形横幅、「查看」按钮与中英文切换" loading="lazy" decoding="async" width="800" height="450"></a><figcaption><b><span class="z">化形横幅、「查看」按钮与中英文切换</span><span class="e">Morph Banner, “View” Button &amp; Language Switch</span></b><span class="z">随机化形时弹出横幅；首领现世的公告带「查看」按钮，点击后镜头移到事件地点、小地图闪烁标记；界面随后切换为英文。</span><span class="e">A banner announces each random morph; the boss alert has a View button that pans the camera and flags the minimap; then the UI switches to English.</span></figcaption></figure>
+<!--/M:shots-->
+    </div>
+  </div>
+</section>
+
+<!-- 地形与天气 -->
+<section id="world">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">捌</div><div><span class="sub">Terrain &amp; Weather</span><h2><span class="z">地形与天气</span><span class="e">Terrain &amp; Weather</span></h2><p><span class="z">一座环海大岛，分为四个子地图，昼夜与天气轮转。</span><span class="e">One great sea-ringed island in four regions, with day, night and shifting skies.</span></p></div></div>
+    <div class="zones">
+      <div class="card rv"><b><span class="z">中山</span><span class="e">Central Mountains</span></b><p><span class="z">岛心祖灵台，4 人出生；灵潮最终收缩至此。</span><span class="e">The Ancestral Altar at the island's heart; 4 spawns, and where the Spirit Tide ends.</span></p></div>
+      <div class="card rv"><b><span class="z">北山</span><span class="e">North Mountains</span></b><p><span class="z">雪峰冰湖、山脊峡谷与叠瀑台。</span><span class="e">Snow peaks and ice lakes, ridges, gorges and terraced falls.</span></p></div>
+      <div class="card rv"><b><span class="z">西山</span><span class="e">West Mountains</span></b><p><span class="z">赤岩火山与熔岩河，竹海连绵。</span><span class="e">Red-rock volcano and lava rivers beside endless bamboo.</span></p></div>
+      <div class="card rv"><b><span class="z">东山</span><span class="e">East Mountains</span></b><p><span class="z">雨林与云泽沼泽水网，沙洲湖与山溪。</span><span class="e">Rainforest and the misty marsh's water maze, sandbar lakes and brooks.</span></p></div>
+    </div>
+    <div class="frame rv" style="border-color:var(--line)">
+<!--M:terrain-->
+<img src="assets/gif/g08_terrain.webp" alt="地形与昼夜天气" loading="lazy" decoding="async" width="800" height="450"><div class="fc"><span class="z">极光下的冰原、熔岩、雨中的竹林、云海浮岛、瀑布、起风的红树林。</span><span class="e">Ice fields under the aurora, lava, bamboo in the rain, floating isles of the cloud sea, waterfalls and windswept mangroves.</span></div>
+<!--/M:terrain-->
+    </div>
+    <h3 class="h3s rv"><span class="z">群系</span><span class="e">Biomes</span></h3>
+    <div class="pills rv" style="justify-content:flex-start;margin-top:0"><span class="z">白沙滩</span><span class="e">White Sands</span><span class="z">青原</span><span class="e">Green Plains</span><span class="z">雨林</span><span class="e">Rainforest</span><span class="z">竹海</span><span class="e">Bamboo Sea</span><span class="z">云泽</span><span class="e">Cloud Marsh</span><span class="z">雪峰</span><span class="e">Snow Peaks</span><span class="z">赤岩火山</span><span class="e">Red-rock Volcano</span><span class="z">祖灵台</span><span class="e">Ancestral Altar</span><span class="z">珊瑚浅海</span><span class="e">Coral Shallows</span></div>
+    <h3 class="h3s rv"><span class="z">天气</span><span class="e">Weather</span></h3>
+    <div class="wx rv">
+      <div><b><span class="z">雨</span><span class="e">Rain</span></b><span class="z">火焰伤害 ×0.85、雷电 ×1.1；水栖上陆减速减轻。</span><span class="e">Fire ×0.85, lightning ×1.1; aquatic land slow eased.</span></div>
+      <div><b><span class="z">雷暴</span><span class="e">Thunderstorm</span></b><span class="z">同雨；玩家附近不时落雷，预警 1.2 秒，造成 8% 最大生命伤害。</span><span class="e">As rain, plus bolts near players: 1.2 s warning, 8% max HP.</span></div>
+      <div><b><span class="z">浓雾</span><span class="e">Thick Fog</span></b><span class="z">所有视野 ×0.65。</span><span class="e">All vision ×0.65.</span></div>
+      <div><b><span class="z">大风</span><span class="e">Gale</span></b><span class="z">飞羽移速 +12%。</span><span class="e">Fliers move 12% faster.</span></div>
+      <div><b><span class="z">极光</span><span class="e">Aurora</span></b><span class="z">仅在夜里：灵力回复 ×2，技能冷却 ×0.85。</span><span class="e">Night only: energy regen ×2, cooldowns ×0.85.</span></div>
+      <div class="x"><b><span class="z">天雷 · 血月 · 陨火 · 黑雾 · 地裂</span><span class="e">Heaven Thunder · Blood Moon · Fire Meteors · Black Fog · Fissures</span></b><span class="z">大灾变后的极端天气轮替：落雷更密、全体增伤、陨火坠落、视野骤减、地裂眩晕。</span><span class="e">Cataclysm extremes in rotation: denser lightning, more damage, falling fire, blinding fog, stunning fissures.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 大灾变 -->
+<section class="cata" id="cata">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">玖</div><div><span class="sub">The Cataclysm</span><h2><span class="z">大灾变</span><span class="e">The Cataclysm</span></h2></div></div>
+    <div class="two">
+      <div class="rv">
+        <p class="trig"><span class="z">场上存活英雄中 <b>5 名到 13 级</b>，或 <b>你本人到 13 级</b>，天地失序。</span><span class="e">When <b>five living heroes reach level 13</b> — or <b>you</b> do — heaven and earth come undone.</span></p>
+        <ol>
+          <li><span class="z"><b>开战</b>：英雄之间可以互相攻击。</span><span class="e"><b>War</b>: heroes can finally hurt each other.</span></li>
+          <li><span class="z"><b>淘汰</b>：死亡即出局，尚未化终极形态者有一次残魂复生。</span><span class="e"><b>Elimination</b>: death is final; those not yet ultimate get one soul-remnant revival.</span></li>
+          <li><span class="z"><b>狂暴</b>：所有中立生物与首领陷入狂暴，无差别攻击身边一切，狂暴异兽涌现。</span><span class="e"><b>Berserk</b>: every neutral and boss turns berserk and attacks anything near; berserk beasts emerge.</span></li>
+          <li><span class="z"><b>天象</b>：天雷、血月、陨火、黑雾、地裂轮替。</span><span class="e"><b>Omens</b>: heaven thunder, blood moon, fire meteors, black fog and fissures take turns.</span></li>
+          <li><span class="z"><b>灵潮</b>：6 分钟后安全区开始向祖灵台收缩，4 分钟收完，圈外持续掉血。</span><span class="e"><b>Spirit Tide</b>: 6 minutes in, the safe zone closes on the Ancestral Altar over 4 minutes; outside it you keep bleeding.</span></li>
+        </ol>
+      </div>
+      <div class="frame rv">
+<!--M:cata-->
+<img src="assets/gif/g05_cata.webp" alt="大灾变降临" loading="lazy" decoding="async" width="800" height="450"><div class="fc"><span class="z">玩家化为终极形态，大灾变降临：天地赤红、地裂纵横，狂暴异兽现世，英雄之间开始混战。</span><span class="e">An ultimate form awakens and the Cataclysm falls: the sky turns red, the ground splits, berserk beasts appear and heroes clash.</span></div>
+<!--/M:cata-->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 观战 -->
+<section class="alt" id="spec">
+  <div class="wrap">
+    <div class="sh rv"><div class="no">拾</div><div><span class="sub">Spectator Mode</span><h2><span class="z">观战模式</span><span class="e">Spectator Mode</span></h2></div></div>
+    <div class="spec">
+      <div class="frame rv">
+<!--M:spec-->
+<img src="assets/gif/g09_spectate.webp" alt="观战模式" loading="lazy" decoding="async" width="800" height="450"><div class="fc"><span class="z">观战十名 AI 的对局：左侧是全员列表，可切换跟随、变速与自由视角。</span><span class="e">Spectate ten AI heroes, with the full roster on the left, follow switching, speed control and free camera.</span></div>
+<!--/M:spec-->
+      </div>
+      <div class="rv">
+        <p><span class="z">在标题页选「观战」（或按 <kbd>V</kbd>），看 10 名 AI 从幼虫一路厮杀到终局。观战没有迷雾，整座岛一览无余。</span><span class="e">Pick “Spectate” on the title screen (or press <kbd>V</kbd>) and watch 10 AI heroes fight from hatchling to finale. No fog — the whole island is yours to watch.</span></p>
+        <ul>
+          <li><kbd>←</kbd> <kbd>→</kbd> <span class="z">切换跟随对象</span><span class="e">switch followed hero</span></li>
+          <li><kbd>F</kbd> <span class="z">跟随 / 自由视角</span><span class="e">follow / free camera</span> · <kbd>L</kbd> <span class="z">跟随领先者</span><span class="e">follow the leader</span></li>
+          <li><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <span class="z">倍速 1× / 2× / 4×</span><span class="e">speed 1× / 2× / 4×</span> · <kbd>I</kbd> <span class="z">详情</span><span class="e">details</span></li>
+          <li><span class="z">拖拽平移、滚轮缩放、点击生灵即跟随；手机上同样支持拖拽与双指缩放。</span><span class="e">Drag to pan, scroll to zoom, click any creature to follow; touch drag and pinch work on phones too.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 下载与在线游玩 -->
+<section id="play">
+  <div class="wrap">
+    <div class="sh rv"><div class="no two">拾壹</div><div><span class="sub">Play &amp; Download</span><h2><span class="z">在线游玩与下载</span><span class="e">Play Online &amp; Download</span></h2><p><span class="z">两个版本都是单个 HTML 文件，打开即玩，无需安装。</span><span class="e">Both builds are a single HTML file. Open it and play — nothing to install.</span></p></div></div>
+    <div class="dl">
+      <div class="card rv">
+        <div class="ver"><div class="ix"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div>
+          <h3><span class="z">电脑版</span><span class="e">PC</span> · <code>ShanhaiGenesis.html</code></h3>
+          <p><span class="z">推荐用 Chrome 打开。键鼠操作，高画质，目标 60 帧。下载后双击即可离线运行。</span><span class="e">Best in Chrome. Mouse and keyboard, high quality, targeting 60 fps. Download it and double-click to play offline.</span></p>
+          <div class="row"><a class="btn pri" href="ShanhaiGenesis.html"><span class="z">在线试玩</span><span class="e">Play now</span></a><a class="btn" href="ShanhaiGenesis.html" download><span class="z">下载 HTML</span><span class="e">Download HTML</span></a></div>
+        </div></div>
+        <div class="ver"><div class="ix"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M18 12h.01"/></svg></div><div>
+          <h3><span class="z">手游版</span><span class="e">Mobile</span> · <code>ShanhaiJing_Mobile.html</code></h3>
+          <p><span class="z">在手机浏览器里打开，横屏游玩；也可以「添加到主屏幕」后全屏运行。默认中画质，触控操作。</span><span class="e">Open in your phone's browser and play in landscape — or “Add to Home Screen” to run full screen. Touch controls, medium quality by default.</span></p>
+          <div class="row"><a class="btn pri" href="ShanhaiJing_Mobile.html"><span class="z">手机试玩</span><span class="e">Play on mobile</span></a><a class="btn" href="ShanhaiJing_Mobile.html" download><span class="z">下载 HTML</span><span class="e">Download HTML</span></a></div>
+        </div></div>
+        <div class="ver"><div class="ix"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></div><div>
+          <h3>GitHub</h3>
+          <p><span class="z">源码仓库与全部素材：</span><span class="e">Repository and all assets: </span><a href="https://github.com/lixuan27/ShanhaiJing">github.com/lixuan27/ShanhaiJing</a></p>
+        </div></div>
+        <p class="req"><span class="z"><b>系统要求：</b>支持 WebGL2 的现代浏览器——电脑上的 Chrome、Edge、Firefox、Safari 新版；手机上的 iOS Safari 与 Android Chrome。两个文件各约 7 MB，首次载入需编译模型，请稍候片刻。</span><span class="e"><b>Requirements:</b> any modern browser with WebGL2 — current Chrome, Edge, Firefox or Safari on desktop; Safari on iOS or Chrome on Android. Each file is about 7 MB; the first load compiles models, so give it a moment.</span></p>
+        <p class="req"><span class="z"><b>添加到主屏幕：</b>iPhone 用 Safari 打开 → 分享 → 「添加到主屏幕」；Android 用 Chrome 打开 → 菜单 → 「添加到主屏幕」或「安装应用」。</span><span class="e"><b>Add to Home Screen:</b> on iPhone, open in Safari → Share → “Add to Home Screen”; on Android, open in Chrome → menu → “Add to Home screen” or “Install app”.</span></p>
+      </div>
+      <div class="card qr rv">
+        <div class="box" data-qr="https://lixuan27.github.io/ShanhaiJing/ShanhaiJing_Mobile.html"></div>
+        <p><span class="z">手机扫码，横屏开玩</span><span class="e">Scan with your phone, then turn it sideways</span></p>
+        <code>lixuan27.github.io/ShanhaiJing/ShanhaiJing_Mobile.html</code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="assets/site/seal.svg" alt="">
+  <div class="kai"><span class="z">物竞天择，适者生存</span><span class="e">Natural selection, survival of the fittest</span></div>
+  <p><span class="z">「山海经」是一款原创国风进化生存游戏，取材上古神话《山海经》等公版典籍；玩法、美术、模型、音乐与文案均为原创。</span><span class="e">An original evolution-survival game inspired by the ancient <i>Classic of Mountains and Seas</i> and other public-domain classics. Gameplay, art, models, music and text are all original.</span></p>
+  <p>© 2026 <a href="https://github.com/lixuan27">lixuan27</a> · <span class="z">保留所有权利</span><span class="e">All rights reserved</span></p>
+</footer>
+
+<div class="lb" aria-hidden="true"><button aria-label="关闭 / Close">×</button><img alt=""><p></p></div>
+<script src="assets/site/site.js"></script>
+</body>
+</html>
