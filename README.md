@@ -29,9 +29,9 @@
 <!--M:cg-->
 <p align="center"><img src="assets/cg/shanhai_cg.webp" width="100%" alt="山海经 CG 动画"></p>
 
-<p align="center"><i>约 23 秒的过场 CG：从山海全景推进，奇幻诸族亮相、终极形态释放超大招、大灾变降临，最后定格在金色标题「山海经」。</i></p>
+<p align="center"><i>43 秒电影式过场：水墨远山晕开，镜头掠过山海、环绕诸族，在慢镜里迎来朱雀焚天与大灾变，最后回到宣纸上的「山海经」。上图为无声预览。</i></p>
 
-<p align="center"><a href="assets/cg/shanhai_cg.webm">▶ 观看高清版（WebM，8.5 MB）</a> · <a href="https://lixuan27.github.io/ShanhaiJing/#cg">在主页观看</a></p>
+<p align="center"><a href="https://lixuan27.github.io/ShanhaiJing/#cg">▶ 在主页观看 1080p 有声版</a> · <a href="assets/cg/shanhai_cg.mp4">下载 MP4（40 MB）</a> · <a href="assets/cg/shanhai_cg.webm">WebM（37 MB）</a></p>
 <!--/M:cg-->
 
 ## 游戏特色

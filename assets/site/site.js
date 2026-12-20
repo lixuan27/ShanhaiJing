@@ -40,10 +40,10 @@
     if (io) io.observe(el); else { el.classList.add('in'); if (el.dataset.src) el.src = el.dataset.src; }
   });
 
-  /* ---------- CG 播放器：<video> 播 webm，不支持时回退为动画 WebP ---------- */
+  /* ---------- CG 播放器：<video> 播 mp4 / webm，都不支持时回退为动画 WebP ---------- */
   D.querySelectorAll('.player').forEach(function (pl) {
     var v = pl.querySelector('video'), btn = pl.querySelector('.play'), fb = pl.dataset.fallback;
-    var can = v && v.canPlayType && v.canPlayType('video/webm; codecs="vp9"') !== '' || (v && v.canPlayType && v.canPlayType('video/webm') !== '');
+    var can = !!(v && v.canPlayType && (v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"') || v.canPlayType('video/webm; codecs="vp9, opus"') || v.canPlayType('video/webm')));
     function fallback() {
       if (!fb || pl.dataset.fb) return; pl.dataset.fb = 1;
       var im = new Image(); im.src = fb; im.alt = pl.dataset.alt || ''; im.decoding = 'async';
